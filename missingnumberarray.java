@@ -16,6 +16,7 @@ class missingnumberarray{
     public static void main(String[] args){
         int [] nums = {3,0,1};
         missingnumberarray mn = new missingnumberarray();
-        mn.missingnumber(MissingNumber);
+        int result=mn.missingnumber(nums);
+        System.out.println("Missingnumber:"+result);
     }
 }
